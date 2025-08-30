@@ -1,0 +1,6 @@
+1	Rahul	password1	m
+2	Priya	password2	c
+3	Rohan	password3	m
+4	Nisha	password4	c
+6	anushka	123	m
+80085	devesh	devesh123	c
